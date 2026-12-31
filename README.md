@@ -17,3 +17,9 @@ This repo contains all talks and sessions i have given at conferences and events
 - Kiro University — powers and MCP | WIT Circle, AWS UG Madurai
 - Kiro University introduction | WIT Circle, AWS UG Madurai
 - AI-DLC & AWS Kiro Panel | CSPIT / AWS Academy CHARUSAT
+- [AWS Certifications, Prep & Exam Strategy](https://www.linkedin.com/feed/update/urn:li:activity:7506562745606131713/) | AWS SBG BMSITM
+- [Launch Event Keynote](https://www.linkedin.com/feed/update/urn:li:activity:7492428167350108161/) | AWS Student Builder Group – JJCET (JJ Engineering College)
+- [Cloud Nexus Hands-On Series – Edition Two: Storage to Serverless](https://www.linkedin.com/feed/update/urn:li:activity:7497515649930473473/) | AWS SBG Silver Oak University & IEEE SB
+- [WIT Circle: Cloud Projects for Your Resume](https://www.linkedin.com/feed/update/urn:li:activity:7488476398878273536/) | WIT Circle, AWS UG Madurai
+- [WIT Circle: Live Resume Review](https://www.linkedin.com/feed/update/urn:li:activity:7487740266104352768/) | WIT Circle, AWS UG Madurai
+- [WIT Circle: AWS Community Ecosystem](https://www.linkedin.com/feed/update/urn:li:activity:7486290492931088384/) | WIT Circle, AWS UG Madurai
