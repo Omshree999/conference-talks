@@ -1,6 +1,25 @@
 # conference-talks
 This repo contains all talks and sessions i have given at conferences and events.
 
+## YouTube Talks
+
+Talks, podcasts and interviews where I speak, with recordings on YouTube.
+
+- [Why platforms need champions, not just features](https://www.youtube.com/watch?v=Nff9bQ5nOSE) | PlatformCon 2026
+- [FinOps by design: Building cost-aware platforms](https://www.youtube.com/watch?v=xgt8ETUheGQ) | PlatformCon 2026
+- [I Am a Cloud Builder & This Is My Story](https://www.youtube.com/watch?v=DCxNizVfKVg) | BeSA Cloud Academy, Episode 3
+- [AI-Powered Incident Response with AWS DevOps Agent](https://www.youtube.com/watch?v=rmUl9N6rLpI) | Builders Skill Sprint – DevOps Month 2026, AWS UG Madurai
+- [Why platform engineering is India’s next big engineering career shift](https://www.youtube.com/watch?v=Px7gfVbUi5A) | Platform Engineering
+- [Shared Cost Allocation in the Age of AI Adoption](https://www.youtube.com/watch?v=bLmTzpiq3jE) | Finout
+- [Vibe Coding — The future of AI-assisted development?](https://www.youtube.com/watch?v=JNBY8P78sfo) | AWS Developers podcast, AWS Summit Bengaluru 2025
+- [Vibe Coding using Amazon Q CLI](https://www.youtube.com/watch?v=WoCDoRcCTu0) | SheTalksAWS, Episode 1
+- [I Got the Job Because of KodeKloud!](https://www.youtube.com/watch?v=F6R4KeE2JzY) | KodeKloud
+- [AWS Security Essentials: Protecting Your Cloud from Day One](https://www.youtube.com/watch?v=DH-kYj7GZS4) | AWS Community Day Vadodara 2024
+- [Building FinOps Culture in a Global Enterprise](https://www.youtube.com/watch?v=86z3yW_VK6c) | FinOps Community - Pune
+- [Shift Left, Secure Right - Embedding security in Cloud Development Lifecycle](https://www.youtube.com/watch?v=JQU39oK8XAA) | Day of Shecurity India
+- [Roadmap With Omshree: Prepare For Cloud Interview](https://www.youtube.com/watch?v=V-X4oaDJfxU) | The Insane Engineer's Show
+- [Fresher with 10+ Jobs and 10+ Certifications](https://youtu.be/fJWTAMwVFTA) | Interview with Praveen Singampalli
+
 ## 2026
 - [AWS Cloud Mentorship & Quiz Session](https://www.linkedin.com/feed/update/urn:li:activity:7541435970844356608/) | AWS SBG University of Allahabad / HackerRank Campus Crew / Quantum Quirks / BeyCamp
 - CloudCraft Conversations | CloudCraft Conversations
