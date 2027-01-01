@@ -23,3 +23,9 @@ This repo contains all talks and sessions i have given at conferences and events
 - [WIT Circle: Cloud Projects for Your Resume](https://www.linkedin.com/feed/update/urn:li:activity:7488476398878273536/) | WIT Circle, AWS UG Madurai
 - [WIT Circle: Live Resume Review](https://www.linkedin.com/feed/update/urn:li:activity:7487740266104352768/) | WIT Circle, AWS UG Madurai
 - [WIT Circle: AWS Community Ecosystem](https://www.linkedin.com/feed/update/urn:li:activity:7486290492931088384/) | WIT Circle, AWS UG Madurai
+- Generative AI on AWS: A Developer's Guide | AWS SBG PRMIT&R
+- [WIT Circle: Certifications, Roadmaps & Vouchers](https://www.linkedin.com/feed/update/urn:li:activity:7483754169603108865/) | WIT Circle, AWS UG Madurai
+- [The Builder's Mic (Track Host)](https://www.linkedin.com/feed/update/urn:li:activity:7482637680120541184/) | AWS Community Day Bengaluru 2026
+- [Why platforms need champions, not just features](https://www.youtube.com/watch?v=Nff9bQ5nOSE) | PlatformCon 2026
+- [FinOps by design: Building cost-aware platforms](https://www.youtube.com/watch?v=xgt8ETUheGQ) | PlatformCon 2026
+- [I Am a Cloud Builder & This Is My Story](https://www.youtube.com/watch?v=DCxNizVfKVg) | BeSA Cloud Academy, Episode 3
