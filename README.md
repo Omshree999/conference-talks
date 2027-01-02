@@ -48,3 +48,8 @@ Talks, podcasts and interviews where I speak, with recordings on YouTube.
 - [Why platforms need champions, not just features](https://www.youtube.com/watch?v=Nff9bQ5nOSE) | PlatformCon 2026
 - [FinOps by design: Building cost-aware platforms](https://www.youtube.com/watch?v=xgt8ETUheGQ) | PlatformCon 2026
 - [I Am a Cloud Builder & This Is My Story](https://www.youtube.com/watch?v=DCxNizVfKVg) | BeSA Cloud Academy, Episode 3
+- [AI-Powered Incident Response with AWS DevOps Agent](https://www.youtube.com/watch?v=rmUl9N6rLpI) | Builders Skill Sprint – DevOps Month 2026, AWS UG Madurai
+- [Launch Event Keynote & Chief Guest](https://www.linkedin.com/feed/update/urn:li:activity:7458361290122764288/) | AWS SBG / Cloud Club Garden City University
+- [Running Applications on Cloud Servers (EC2 & S3)](https://www.linkedin.com/feed/update/urn:li:activity:7457628986328903680/) | AWS SBG TIU
+- [POV: Let's upgrade you from SDLC to AI-DLC](https://aws-community-day-rose.vercel.app/) | AWS Student Community Day 2026, CHARUSAT
+- [Future-Proofing Your Tech Career in the Age of AI](https://aws-community-day-rose.vercel.app/) | AWS Student Community Day 2026, CHARUSAT
